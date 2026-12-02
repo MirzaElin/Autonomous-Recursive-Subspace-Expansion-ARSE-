@@ -1,0 +1,12 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "layer_index": -4,
+  "mu_gate": 0.85,
+  "top_m": 16,
+  "ridge_lambda": 0.001,
+  "max_atoms": 2048,
+  "calibration_percentile": 95.0,
+  "batch_size": 8,
+  "max_length": 128,
+  "seed": 42
+}
